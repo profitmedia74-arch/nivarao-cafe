@@ -1013,11 +1013,33 @@ button {
   color: var(--cream);
 }
 
+.video-embed {
+  position: relative;
+  width: calc(100% - 2rem);
+  max-width: 380px;
+  aspect-ratio: 9 / 16;
+  margin: 1.5rem auto 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--cream-warm);
+  border: 1px solid var(--border);
+}
+
+.video-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
 .video-body {
-  padding: 1.7rem;
+  padding: 1.5rem 1.7rem 1.7rem;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
+  text-align: center;
   gap: 0.65rem;
 }
 
@@ -1040,7 +1062,8 @@ button {
 .video-body p {
   font-size: 0.93rem;
   color: var(--brown-600);
-  margin-bottom: 0.45rem;
+  margin-bottom: 0;
+  max-width: 40ch;
 }
 
 /* ---------- 7. Reviews Section ---------- */
